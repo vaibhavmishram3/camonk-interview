@@ -117,6 +117,28 @@
       "date": "2025-12-10T16:30:00.000Z",
       "coverImage": "https://images.pexels.com/photos/3183197/pexels-photo-3183197.jpeg",
       "content": "Ethics form the backbone of trust in financial systems. With increased automation and complex instruments, ethical judgment plays a crucial role in decision-making. Short-term gains achieved through unethical practices often lead to long-term damage.\n\nProfessionals must prioritize transparency, integrity, and accountability. Strong ethical frameworks protect not only clients but also the credibility of the profession.\n\nIn an era of rapid change, ethics remain a constant guiding principle."
+    },
+    {
+      "id": "7824",
+      "title": "Beyond the Scroll: A Guide to Digital Minimalism in 2026",
+      "description": "Feeling overwhelmed by notifications and endless feeds? Discover how to curate your digital life to reclaim your time, focus, and mental clarity without deleting your favourite apps.",
+      "content": "We live in an era of \"hyper-connectivity.\" In 2026, the average person spends more than seven hours a day interacting with digital interfaces. While technology is a powerful tool, it often feels like the tool is using us.  Digital Minimalism isn't about throwing your smartphone into the ocean; it’s about intentionality. It’s the practice of optimizing your digital life so that you only spend time on the things that add genuine value to your life.  The Three Pillars of a Minimalist Digital Life To get started, you don't need a total \"blackout.\" You just need a strategy.  The \"Value\" Audit: Look at every app on your home screen. Ask yourself: Does this app serve a specific purpose, or do I open it out of habit? If it doesn’t provide utility or deep joy, move it to a folder or delete it.  Notification Sovereignty: Your phone should not be allowed to interrupt your real-world conversations. Turn off all non-human notifications. If it’s not a text or a call from a real person, it can wait until you choose to check it.  Defined Digital Windows: Instead of grazing on social media all day, set \"windows\" for consumption. For example, 30 minutes after lunch or an hour in the evening. This prevents the \"phantom scroll\" during work or family time.  Why It Matters When you clear the digital clutter, something amazing happens: your attention span returns. You’ll find it easier to read a book, engage in deep work, or simply sit with your thoughts without reaching for a distraction.  \"The cost of a thing is the amount of what I call life which is required to be exchanged for it, immediately or in the long run.\" — Henry David Thoreau  Small Wins to Start Today Grey Scale Mode: Turn your phone screen to black and white. It makes the colorful icons of social media much less addictive.  The Bedside Rule: Keep your phone in another room while you sleep. Use a physical alarm clock instead.  Unsubscribe Sunday: Spend 10 minutes every Sunday unsubscribing from marketing emails you never read.",
+      "coverImage": "https://images.unsplash.com/photo-1516383740770-fbcc5ccbece0?q=80&w=2000&auto=format&fit=crop",
+      "category": [
+        "TECH"
+      ],
+      "date": "2026-01-17T07:16:31.926Z"
+    },
+    {
+      "id": "c5ac",
+      "title": "The Algorithmic Auditor: How AI is Redefining Trust",
+      "description": "Why the next generation of Chartered Accountants will spend more time reviewing code than spreadsheets.",
+      "content": "Discuss how machine learning can flag anomalies in transaction data faster than any human. Mention that the \"Human-in-the-loop\" model is the future of professional services.",
+      "coverImage": "https://images.unsplash.com/photo-1677442136019-21780ecad995",
+      "date": "2026-01-17T20:18:35.937Z",
+      "category": [
+        "General"
+      ]
     }
   ]
 }
