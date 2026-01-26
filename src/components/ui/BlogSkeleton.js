@@ -1,0 +1,4 @@
+import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+export default function BlogSkeleton() {
+    return (_jsx("div", { className: "flex flex-col bg-white", children: [...Array(6)].map((_, i) => (_jsxs("div", { className: "p-5 border-b border-slate-100 animate-pulse flex flex-col gap-3", children: [_jsxs("div", { className: "flex justify-between items-center", children: [_jsxs("div", { className: "flex gap-2", children: [_jsx("div", { className: "h-4 w-14 bg-slate-100" }), " ", _jsx("div", { className: "h-4 w-14 bg-slate-100" }), " "] }), _jsx("div", { className: "h-3 w-10 bg-slate-50" }), " "] }), _jsx("div", { className: "space-y-2", children: _jsx("div", { className: "h-4 w-[85%] bg-slate-200" }) }), _jsxs("div", { className: "space-y-1.5", children: [_jsx("div", { className: "h-3 w-full bg-slate-100" }), _jsx("div", { className: "h-3 w-2/3 bg-slate-100" })] })] }, i))) }));
+}

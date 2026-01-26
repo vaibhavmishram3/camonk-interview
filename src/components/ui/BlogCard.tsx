@@ -9,12 +9,17 @@ function cn(...inputs: any[]) {
   return twMerge(clsx(inputs));
 }
 
-export default function BlogCard({ blog }: { blog: Blog }) {
+type BlogCardProps = {
+  blog: Blog;
+  onClick?: () => void; // optional
+};
+
+export default function BlogCard({ blog, onClick }: BlogCardProps) {
   const { id } = useParams();
   const isActive = id === String(blog.id);
 
   return (
-    <Link to={`/blogs/${blog.id}`} className="block group outline-none">
+    <Link to={`/blogs/${blog.id}`} className="block group outline-none" onClick={onClick}>
       <Card
         className={cn(
           "relative p-5 transition-all duration-300 ease-in-out border-0 border-b border-slate-100",
