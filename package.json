@@ -1,11 +1,14 @@
 {
+
+  "homepage": "https://vaibhavmishram3.github.io/camonk-interview/",
   "name": "camonk-interview",
   "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "vite build",
+    "deploy": "gh-pages -d dist",
     "lint": "eslint .",
     "preview": "vite preview",
     "server": "json-server --watch db.json --port 3001"
